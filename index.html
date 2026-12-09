@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LLM Gateway - Live Project View</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --success: #4ade80;
+            --error: #f87171;
+            --border: #334155;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            margin: 0;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 2rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--accent);
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 1.2rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 1.5rem;
+            border: 1px solid var(--border);
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            border-color: var(--accent);
+        }
+
+        .card h2 {
+            font-size: 1.25rem;
+            color: var(--accent);
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .card ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .card li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        .card li:last-child {
+            border-bottom: none;
+        }
+
+        .highlight {
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
+        .tag {
+            background-color: rgba(56, 189, 248, 0.1);
+            color: var(--accent);
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin-left: 0.5rem;
+        }
+
+        .full-width {
+            grid-column: 1 / -1;
+        }
+
+        pre {
+            background-color: #0f172a;
+            padding: 1rem;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-family: monospace;
+            font-size: 0.9rem;
+            color: #a7f3d0;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 3rem;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .status-dot {
+            height: 8px;
+            width: 8px;
+            background-color: var(--success);
+            border-radius: 50%;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>LLM Gateway Project</h1>
+            <p class="subtitle">A Unified Middleware for Multi-Provider LLM Integration using LiteLLM & LangChain</p>
+        </header>
+
+        <div class="grid">
+            <!-- Project Overview -->
+            <div class="card full-width">
+                <h2>🚀 Project Overview</h2>
+                <p style="color: var(--text-muted);">
+                    This project demonstrates how to build a production-grade LLM Gateway. It acts as a smart middleware layer between your application and multiple LLM providers (OpenAI, Anthropic, Groq, etc.), solving pain points like provider-specific SDKs, lack of fallbacks, and cost tracking.
+                </p>
+            </div>
+
+            <!-- Tech Stack -->
+            <div class="card">
+                <h2>⚙️ Tech Stack & Tools</h2>
+                <ul>
+                    <li><span class="highlight">LiteLLM</span> <span class="tag">Core Gateway</span></li>
+                    <li><span class="highlight">LangChain</span> <span class="tag">Orchestration</span></li>
+                    <li><span class="highlight">Python</span> <span class="tag">Language</span></li>
+                    <li><span class="highlight">Jupyter Notebook</span> <span class="tag">Dev Environment</span></li>
+                </ul>
+            </div>
+
+            <!-- Key Features -->
+            <div class="card">
+                <h2>✨ Key Capabilities</h2>
+                <ul>
+                    <li><span class="status-dot"></span> Unified API for 100+ Providers</li>
+                    <li><span class="status-dot"></span> Automatic Fallbacks on Failure</li>
+                    <li><span class="status-dot"></span> Centralized Cost & Token Tracking</li>
+                    <li><span class="status-dot"></span> In-Memory & Redis Caching</li>
+                    <li><span class="status-dot"></span> Smart Routing (Latency/Cost/Business Logic)</li>
+                    <li><span class="status-dot"></span> PII Redaction & Prompt Injection Guards</li>
+                </ul>
+            </div>
+
+            <!-- Environment -->
+            <div class="card">
+                <h2>🌍 Environment Configuration</h2>
+                <pre>
+Name: LLM gateways
+Python: >=3.10.2
+Current Conda Env: 3.12.0
+System Python: 3.14.3
+                </pre>
+            </div>
+
+            <!-- Dependencies -->
+            <div class="card">
+                <h2>📦 Dependencies</h2>
+                <pre>
+litellm
+langchain
+langchain-community
+langchain-openai
+langchain-litellm
+python-dotenv
+                </pre>
+            </div>
+
+            <!-- Architecture -->
+            <div class="card full-width">
+                <h2>🏛️ Architecture Diagram</h2>
+                <pre>
+┌─────────────────────────────┐
+│       Your Application      │
+│  (Chatbot, RAG, Agent, etc) │
+└──────────────┬──────────────┘
+               │
+               ▼
+┌─────────────────────────────┐
+│       LLM GATEWAY           │
+│  • Routing                  │
+│  • Fallbacks                │
+│  • Caching                  │
+│  • Rate Limiting            │
+│  • Cost Tracking            │
+└──────┬─────┬─────┬─────┬────┘
+       │     │     │     │
+       ▼     ▼     ▼     ▼
+    OpenAI Claude Gemini Groq
+                </pre>
+            </div>
+
+            <!-- Workflow -->
+            <div class="card full-width">
+                <h2>🔄 Implementation Workflow</h2>
+                <ol style="color: var(--text-muted); padding-left: 1.5rem; list-style-type: decimal;">
+                    <li><strong>Setup:</strong> Install dependencies and load API keys from <code>.env</code>.</li>
+                    <li><strong>Unified Access:</strong> Use <code>completion()</code> to call different providers with identical code.</li>
+                    <li><strong>Fallbacks:</strong> Configure primary and backup models for high availability.</li>
+                    <li><strong>Routing:</strong> Implement smart routing strategies (least-busy, latency-based) using LiteLLM Router.</li>
+                    <li><strong>Guardrails:</strong> Apply input/output callbacks for PII redaction and prompt injection blocking.</li>
+                    <li><strong>Integration:</strong> Plug the gateway into LangChain chains for agentic workflows.</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Live View of Repository: <a href="llm_gateway_work.ipynb" style="color: var(--accent);">llm_gateway_work.ipynb</a></p>
+            <p>Generated from: LLM Gateways Project | KRISHAI Technologies</p>
+        </div>
+    </div>
+
+    <script>
+        // Simple script to add dynamic year to footer if needed, 
+        // or to add interactivity in the future.
+        document.addEventListener('DOMContentLoaded', () => {
+            const year = new Date().getFullYear();
+            // No dynamic elements strictly required for this static overview, 
+            // but structure is ready for extension.
+            console.log("LLM Gateway Live Page Loaded");
+        });
+    </script>
+</body>
+</html>

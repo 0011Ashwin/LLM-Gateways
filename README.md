@@ -10,6 +10,10 @@ An **LLM Gateway** acts as a smart middleware layer sitting between your applica
 
 It solves key production challenges by providing a single, unified interface for routing, automatic fallbacks, caching, cost tracking, rate limiting, and observability.
 
+## 🏗️ Live Project View
+
+For a visual overview of the repository structure, dependencies, and architectural workflow, please view the **[Live Page](index.html)**.
+
 ```
                     ┌─────────────────────────────┐
                     │       Your Application      │
@@ -363,6 +367,7 @@ litellm.input_callback = [injection_guardrail]
 ```
 .
 ├── README.md               # Project documentation & reference guide
+├── index.html              # Live overview page
 ├── llm_gateway_work.ipynb  # Interactive Jupyter notebook with complete tutorial & demos
 └── pyproject.toml          # Project configuration & python setup
 ```
@@ -371,5 +376,5 @@ litellm.input_callback = [injection_guardrail]
 
 ## 📜 License & Credits
 
-Tutorial created by **Krish Naik | KRISHAI Technologies**.  
+Tutorial created by **Krish Naik | KRISHAI Technologies**.
 Built using [LiteLLM](https://github.com/BerriAI/litellm) and [LangChain](https://github.com/langchain-ai/langchain).
